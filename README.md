@@ -1,5 +1,5 @@
 # Config files for my prefered editor
-.
+~/.config/nvim/
 ├── init.lua
 ├── lua
 │   └── config
