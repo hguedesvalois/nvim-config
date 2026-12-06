@@ -1,4 +1,5 @@
 # Config files for my prefered editor
+```bash
 ~/.config/nvim/
 ├── init.lua
 ├── lua
@@ -9,5 +10,4 @@
 │       └── statusline.lua
 ├── nvim-pack-lock.json
 └── README.md
-
-3 directories, 7 files
+```
