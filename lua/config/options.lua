@@ -31,3 +31,5 @@ vim.opt.signcolumn = "yes"
 vim.opt.colorcolumn = "120"
 
 vim.opt.mouse = "a"
+
+vim.opt.swapfile = false
