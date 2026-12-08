@@ -1,5 +1,7 @@
 vim.opt.number = true
 
+vim.opt.relativenumber = true
+
 vim.opt.syntax = "enable"
 
 vim.opt.autoindent = true

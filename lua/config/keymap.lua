@@ -10,14 +10,12 @@ map("n", "<Leader>tn", ":tabnext<CR>", opts)
 map("n", "<Leader>tp", ":tabprev<CR>", opts)
 map("n", "<Leader>td", ":tabclose<CR>", opts)
 
--- open
+-- Open explorer
 map("n", "<Leader>e", ":Lexplore<CR>", opts)
-map("n", "<Leader>f", ":find", opts)
 
--- buffer
+-- Moving between buffers
 map("n", "<Leader>bn", ":bn<CR>", opts)
 map("n", "<Leader>bp", ":bp<CR>", opts)
-
 
 -- moving lines of code up and down
 -- Normal mode: move current line down/up
@@ -29,8 +27,8 @@ map("i", "<C-j>", "<Esc>:m .+1<CR>==gi", opts)
 map("i", "<C-k>", "<Esc>:m .-2<CR>==gi", opts)
 
 -- Visual mode: move selection down/up and reselect
-map("v", "<C-j>", ":m '>+1<CR>gv=gv", opts)
-map("v", "<C-k>", ":m '<-2<CR>gv=gv", opts)
+map({ "v", "x" }, "<C-j>", ":m '>+1<CR>gv=gv", opts)
+map({ "v", "x" }, "<C-k>", ":m '<-2<CR>gv=gv", opts)
 
 -- Split and resize panes
 map("n", "<leader>sv", "<C-w>v", { desc = "Split vertically" })
@@ -38,7 +36,20 @@ map("n", "<leader>sh", "<C-w>s", { desc = "Split horizontally" })
 map("n", "<leader>se", "<C-w>=", { desc = "Equalize panes" })
 map("n", "<leader>sx", "<cmd>close<CR>", { desc = "Close current pane" })
 
-map("n", "<C-Up>",    "<cmd>resize +2<CR>",          { desc = "Increase height" })
-map("n", "<C-Down>",  "<cmd>resize -2<CR>",          { desc = "Decrease height" })
-map("n", "<C-Left>",  "<cmd>vertical resize -2<CR>", { desc = "Decrease width" })
+map("n", "<C-Up>", "<cmd>resize +2<CR>", { desc = "Increase height" })
+map("n", "<C-Down>", "<cmd>resize -2<CR>", { desc = "Decrease height" })
+map("n", "<C-Left>", "<cmd>vertical resize -2<CR>", { desc = "Decrease width" })
 map("n", "<C-Right>", "<cmd>vertical resize +2<CR>", { desc = "Increase width" })
+
+-- Copy and paste to system clipboard
+map({ "n", "v", "x" }, "<leader>y", '"+y<CR>')
+map({ "n", "v", "x" }, "<leader>p", '"+p<CR>')
+
+-- Write and quit
+map("n", "<leader>q", ":q<CR>")
+map("n", "<leader>w", ":w<CR>")
+
+-- LSP
+map("n", "<leader>lf", function()
+  vim.lsp.buf.format({ async = true })
+end, { desc = "Format buffer" })
