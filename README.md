@@ -1,4 +1,4 @@
-# Config files for my prefered editor
+# Nvim config
 ```bash
 ~/.config/nvim/
 ├── init.lua
