@@ -16,6 +16,7 @@ map("n", "<Leader>e", ":Lexplore<CR>", opts)
 -- Moving between buffers
 map("n", "<Leader>bn", ":bn<CR>", opts)
 map("n", "<Leader>bp", ":bp<CR>", opts)
+map("n", "<Leader>bd", ":bd<CR>", opts)
 
 -- moving lines of code up and down
 -- Normal mode: move current line down/up
@@ -42,8 +43,8 @@ map("n", "<C-Left>", "<cmd>vertical resize -2<CR>", { desc = "Decrease width" })
 map("n", "<C-Right>", "<cmd>vertical resize +2<CR>", { desc = "Increase width" })
 
 -- Copy and paste to system clipboard
-map({ "n", "v", "x" }, "<leader>y", '"+y<CR>')
-map({ "n", "v", "x" }, "<leader>p", '"+p<CR>')
+map({ "n", "v", "x" }, "<leader>y", '"+y')
+map({ "n", "v", "x" }, "<leader>p", '"+p')
 
 -- Write and quit
 map("n", "<leader>q", ":q<CR>")

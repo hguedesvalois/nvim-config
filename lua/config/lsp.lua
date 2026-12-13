@@ -1,5 +1,3 @@
-vim.pack.add({ "https://github.com/neovim/nvim-lspconfig" })
-
 vim.lsp.config("lua_ls", {
   settings = {
     Lua = {
@@ -14,6 +12,7 @@ vim.lsp.config("lua_ls", {
 
 -- Autocompletion via LSP nativo (sem plugins extras)
 vim.opt.completeopt = { "menuone", "noselect", "popup" }
+vim.opt.pumheight = 10 
 
 vim.api.nvim_create_autocmd("LspAttach", {
   callback = function(ev)
