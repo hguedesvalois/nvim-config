@@ -1,3 +1,6 @@
+-- Title: My NeoVim Config
+-- Author: Henrique Guedes
+-- =======================
 local map = vim.keymap.set
 local opts = { silent = true }
 
@@ -18,6 +21,9 @@ map("n", "<Leader>bn", ":bn<CR>", opts)
 map("n", "<Leader>bp", ":bp<CR>", opts)
 map("n", "<Leader>bd", ":bd<CR>", opts)
 
+-- Close all buffers except current
+map('n', '<leader>bo', ':%bd|e#|bd#<CR>', { desc = 'Close all buffers except current' })
+
 -- moving lines of code up and down
 -- Normal mode: move current line down/up
 map("n", "<C-j>", ":m .+1<CR>==", opts)
@@ -30,6 +36,10 @@ map("i", "<C-k>", "<Esc>:m .-2<CR>==gi", opts)
 -- Visual mode: move selection down/up and reselect
 map({ "v", "x" }, "<C-j>", ":m '>+1<CR>gv=gv", opts)
 map({ "v", "x" }, "<C-k>", ":m '<-2<CR>gv=gv", opts)
+
+-- Better indenting in visual mode
+map("v", "<", "<gv", { desc = "Indent left and reselect" })
+map("v", ">", ">gv", { desc = "Indent right and reselect" })
 
 -- Split and resize panes
 map("n", "<leader>sv", "<C-w>v", { desc = "Split vertically" })
