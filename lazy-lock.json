@@ -4,6 +4,6 @@
   "lualine.nvim": { "branch": "master", "commit": "221ce6b2d999187044529f49da6554a92f740a96" },
   "mini.pairs": { "branch": "main", "commit": "e332261859814c307e72458222070f84b6d6f4e8" },
   "netrw.nvim": { "branch": "master", "commit": "3daee12345d45cd2804a3ae3a31c1f747fdeb54a" },
-  "nvim-lspconfig": { "branch": "master", "commit": "679e0746bcc04d523235fe5c3af5a11bd5edf75d" },
+  "nvim-lspconfig": { "branch": "master", "commit": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334" },
   "nvim-web-devicons": { "branch": "master", "commit": "ff24e6b2dca4468aceb55418aa6938273dadb8eb" }
 }
